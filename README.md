@@ -37,7 +37,7 @@ I enjoy building end-to-end machine learning and deep learning solutions, from d
 - Power BI
 
 **Programming**
-
+- R
 - Python
 - SQL
 
