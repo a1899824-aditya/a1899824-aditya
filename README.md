@@ -1,5 +1,7 @@
 # Hi, I'm Aditya Venugopalan 👋
 
+[![GitHub](https://img.shields.io/badge/GitHub-a1899824--aditya-black?logo=github)](https://github.com/a1899824-aditya)
+
 🎓 Master of Data Science student at the University of Adelaide
 
 I enjoy building end-to-end machine learning and deep learning solutions, from data preprocessing and model development to deployment.
@@ -92,6 +94,12 @@ I enjoy building end-to-end machine learning and deep learning solutions, from d
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=a1899824-aditya&theme=github-dark"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=a1899824-aditya&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ## 📫 Connect with Me
