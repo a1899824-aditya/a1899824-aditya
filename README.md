@@ -1,16 +1,85 @@
-## Hi there 👋
+# Hi, I'm Aditya Venugopalan 👋
 
-<!--
-**a1899824-aditya/a1899824-aditya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master of Data Science student at the University of Adelaide
 
-Here are some ideas to get you started:
+I enjoy building end-to-end machine learning and deep learning solutions, from data preprocessing and model development to deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔍 Areas of Interest
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Data Analytics
+- Predictive Modelling
+- Artificial Intelligence
+
+---
+
+## 🛠️ Technical Skills
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,mysql,git,github,vscode" />
+</p>
+
+**Libraries & Tools**
+
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Keras
+- Streamlit
+- Tableau
+- Power BI
+
+**Programming**
+
+- Python
+- SQL
+
+**Machine Learning & Deep Learning**
+
+- TensorFlow
+- Keras
+- Scikit-learn
+- ResNet50
+- CNNs
+
+**Data Analysis**
+
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+**Visualisation**
+
+- Tableau
+- Power BI
+
+---
+
+## 📌 Featured Projects
+
+- 🩺 Medical Image Classification using CNNs and ResNet50
+- 📡 Hybrid RF/FSO Signal Attenuation Prediction
+- 💳 Credit Card Fraud Detection
+- 📈 Customer Churn Prediction
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Deep Learning
+- MLOps
+- Model Deployment
+- Cloud-based Machine Learning
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/a1899824-aditya
+- LinkedIn : https://www.linkedin.com/in/aditya-nediyirippil-3a565a230/
