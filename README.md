@@ -79,6 +79,21 @@ I enjoy building end-to-end machine learning and deep learning solutions, from d
 
 ---
 
+---
+
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=a1899824-aditya&show_icons=true&theme=github_dark" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=a1899824-aditya&layout=compact&theme=github_dark" height="170"/>
+</p>
+
+## 🔥 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=a1899824-aditya&theme=github-dark"/>
+</p>
+
 ## 📫 Connect with Me
 
 - GitHub: https://github.com/a1899824-aditya
